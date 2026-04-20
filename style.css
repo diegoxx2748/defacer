@@ -1,0 +1,78 @@
+:root {
+    --primary: #00ff41;
+    --bg: #000;
+}
+
+body, html {
+    margin: 0; padding: 0;
+    width: 100%; height: 100%;
+    background: var(--bg);
+    font-family: 'Courier New', monospace;
+    overflow: hidden;
+    color: var(--primary);
+}
+
+/* Matrix Background Canvas */
+#matrix {
+    position: fixed;
+    top: 0; left: 0;
+    z-index: -1;
+}
+
+.overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Biar teks gampang dibaca */
+    pointer-events: none;
+}
+
+.sc-container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+/* Avatar Styling */
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 3px solid var(--primary);
+    box-shadow: 0 0 20px var(--primary);
+    filter: grayscale(100%) contrast(120%);
+    margin-bottom: 20px;
+}
+
+.hacker-name {
+    font-size: 3.5rem;
+    margin: 0;
+    text-shadow: 0 0 10px var(--primary);
+    letter-spacing: 5px;
+}
+
+.slogan {
+    font-style: italic;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.terminal-box {
+    background: rgba(0, 0, 0, 0.8);
+    border: 1px solid var(--primary);
+    padding: 20px;
+    width: 80%;
+    max-width: 600px;
+    min-height: 100px;
+    font-size: 1.1rem;
+}
+
+.footer-msg {
+    margin-top: 40px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
